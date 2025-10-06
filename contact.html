@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Grind Café - Contact</title>
+  <meta name="description" content="Get in touch with Urban Grind Café. We'd love to hear from you about events, catering, or feedback.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans antialiased">
+  <!-- Header -->
+  <header class="bg-white/90 backdrop-blur fixed w-full z-50 border-b border-gray-200">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-semibold text-gray-800">Urban Grind Café</a>
+      <div class="hidden md:flex items-center space-x-6">
+        <a href="index.html" class="text-gray-600 hover:text-gray-900">Home</a>
+        <a href="about.html" class="text-gray-600 hover:text-gray-900">About</a>
+        <a href="index.html#menu" class="text-gray-600 hover:text-gray-900">Menu</a>
+        <a href="contact.html" class="text-gray-600 hover:text-gray-900">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative min-h-screen bg-center bg-cover" style="background-image: url('https://images.unsplash.com/photo-1693138172121-a00e0ce5fe7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwyfHxiYXJpc3RhJTIwYXQlMjB0aGUlMjBjb3VudGVyJTIwaW52aXRpbmclMjBjdXN0b21lcnN8ZW58MHwwfHx8MTc1OTczNDYxM3ww&ixlib=rb-4.1.0&q=80&w=1080');">
+    <div class="absolute inset-0 bg-black opacity-60"></div>
+    <div class="relative z-10 flex items-center justify-center h-full px-4">
+      <div class="text-center text-white max-w-2xl">
+        <h1 class="font-[primary-font] text-4xl md:text-5xl font-bold mb-4">Get in Touch</h1>
+        <p class="font-[secondary-font] text-lg md:text-xl mb-6">Have a question, want to book an event, or curious about catering? Send us a message.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form + Details -->
+  <main class="py-12">
+    <section class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+      <form class="bg-white p-6 rounded-xl shadow" id="contact-form">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Name</label>
+            <input type="text" name="name" required class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" name="email" required class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+          </div>
+        </div>
+        <div class="mt-4">
+          <label class="block text-sm font-medium text-gray-700">Message</label>
+          <textarea name="message" rows="5" required class="mt-1 w-full border border-gray-300 rounded-md p-2"></textarea>
+        </div>
+        <div class="mt-4">
+          <button type="submit" class="bg-yellow-500 text-black px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-all duration-300">Send Message</button>
+        </div>
+      </form>
+
+      <aside class="space-y-6">
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="font-semibold mb-2">Visit Us</h3>
+          <p class="text-sm">📍 456 Bean Avenue, Coffee District</p>
+          <p class="text-sm">⏰ Hours: Mon-Fri 6:00 AM - 8:00 PM, Sat-Sun 7:00 AM - 9:00 PM</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow">
+          <h3 class="font-semibold mb-2">Call</h3>
+          <p class="text-sm">☎️ (555) 012-3456</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#3C2415] text-white">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-2">
+        <h3 class="text-2xl font-bold">Urban Grind Café</h3>
+        <p class="text-sm text-gray-200">Your neighborhood coffee haven, serving artisanal brews and fresh pastries daily.</p>
+      </div>
+      <div class="space-y-2">
+        <h4 class="font-semibold">Hours</h4>
+        <p class="text-sm">Mon-Fri: 6:00 AM - 8:00 PM</p>
+        <p class="text-sm">Sat-Sun: 7:00 AM - 9:00 PM</p>
+      </div>
+      <div class="space-y-2">
+        <h4 class="font-semibold">Address</h4>
+        <p class="text-sm">456 Bean Avenue, Coffee District</p>
+      </div>
+      <div class="space-y-2">
+        <h4 class="font-semibold">Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html#menu" class="hover:underline">Coffee Menu</a></li>
+          <li><a href="about.html" class="hover:underline">Our Story</a></li>
+          <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-gray-600 mx-4 opacity-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center text-sm text-gray-200">
+      <span>© 2025 Urban Grind Café. All rights reserved.</span>
+      <span>Fair Trade • Locally Roasted</span>
+    </div>
+  </footer>
+</body>
+</html>
